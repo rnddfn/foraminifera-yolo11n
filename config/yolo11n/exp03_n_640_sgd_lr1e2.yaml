@@ -1,0 +1,27 @@
+experiment:
+  name: exp03_n_640_sgd_lr1e2
+  description: "Backup YOLO11n | 640px | SGD | lr0=1e-2 (tinggi)"
+  enable_offline_aug: true
+  aug_mode: standard
+
+model: yolo11n.pt
+
+train:
+  epochs: 100
+  patience: 25
+  imgsz: 640
+  batch: 16
+  optimizer: SGD
+  lr0: 0.01
+  weight_decay: 0.0005
+  cos_lr: true
+  flipud: 0.5
+  fliplr: 0.5
+  scale: 0.25
+  hsv_h: 0.005
+  hsv_s: 0.25
+  hsv_v: 0.20
+  close_mosaic: 15
+  cache: ram
+  workers: 8
+  seed: 42

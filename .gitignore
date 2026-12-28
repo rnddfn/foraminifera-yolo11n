@@ -1,0 +1,33 @@
+# dataset & hasil
+data/dataset/
+data/prepared/
+data/prepared_plavetic/
+outputs/*
+!outputs/.gitkeep
+outputs_results/
+runs/
+docs/
+preview_anotasi.png
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# konfigurasi & eksperimen non-utama
+config/exp*.yaml
+config/yolo11n/exp17*.yaml
+config/yolo11n/exp18*.yaml
+config/yolo11n/exp19*.yaml
+config/yolo11n/exp20*.yaml
+data/*_plavetic.py
+notebooks/colab_train_plavetic.ipynb
+
+# cache python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
