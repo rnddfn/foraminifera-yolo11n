@@ -5,20 +5,20 @@ Implementasi deteksi multi-objek 29 spesies foraminifera bentik pada citra mikro
 ## Struktur Proyek
 
 ```text
-├── config/yolo11n/     # 16 konfigurasi eksperimen faktorial YOLO11n (640/1024, B16/B32, AdamW/SGD, LR)
+├── config/yolo11n/     
 ├── data/
-│   ├── prepare.py      # Deduplikasi MD5, konversi anotasi, & slide-level group split (144 preparat)
-│   └── augment.py      # Augmentasi offline simetri dihedral D4 (khusus data latih)
+│   ├── prepare.py      
+│   └── augment.py      
 ├── notebooks/
-│   ├── colab_train.ipynb           # Runner pelatihan & evaluasi Google Colab
-│   ├── eda.ipynb                   # Eksplorasi data (distribusi 60 -> 29 spesies & split)
-│   └── plot_kurva_pelatihan.ipynb  # Visualisasi kurva pelatihan & validasi
+│   ├── colab_train.ipynb           
+│   ├── eda.ipynb                   
+│   └── plot_kurva_pelatihan.ipynb  
 ├── utils/
-│   └── gradcam.py      # Visualisasi peta aktivasi Grad-CAM lapisan P3
+│   └── gradcam.py      
 ├── tests/
-│   └── test_prepare.py # Pengujian unit pipeline data
-├── train.py            # Pelatihan YOLO11n berbasis YAML (+ auto-resume)
-├── eval.py             # Evaluasi Val/Test & ekspor metrik JSON/CSV
-├── predict.py          # Inferensi bounding box & overlay Grad-CAM
-└── requirements.txt    # Daftar dependensi Python
+│   └── test_prepare.py 
+├── train.py            
+├── eval.py             
+├── predict.py          
+└── requirements.txt    
 ```
