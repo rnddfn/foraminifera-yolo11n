@@ -22,31 +22,3 @@ Implementasi deteksi multi-objek 29 spesies foraminifera bentik pada citra mikro
 ├── predict.py          # Inferensi bounding box & overlay Grad-CAM
 └── requirements.txt    # Daftar dependensi Python
 ```
-
-## Cara Menjalankan
-
-1. **Instal dependensi**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-2. **Persiapan dataset** (letakkan ZIP dataset Plavetić et al., 2025 di `data/dataset/`)
-   ```bash
-   python -m data.prepare --raw-dir data/dataset --output-dir data/prepared --seed 42 --aug-mode standard
-   ```
-
-3. **Pelatihan model (contoh baseline E1)**
-   ```bash
-   python train.py --config config/yolo11n/exp01_n_640_adamw_lr1e3.yaml --data data/prepared/data.yaml
-   ```
-
-4. **Evaluasi & prediksi + Grad-CAM**
-   ```bash
-   python eval.py --weights outputs/exp01_n_640_adamw_lr1e3/weights/best.pt --split test
-   python predict.py --weights outputs/exp01_n_640_adamw_lr1e3/weights/best.pt --source data/prepared/test/images --gradcam
-   ```
-
-5. **Pengujian unit**
-   ```bash
-   pytest tests/test_prepare.py
-   ```
